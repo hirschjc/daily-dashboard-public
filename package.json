@@ -1,0 +1,25 @@
+{
+  "name": "daily-dashboard",
+  "version": "1.0.0",
+  "description": "Daily Note Dashboard",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "build": {
+    "appId": "com.hirschla.dailydashboard",
+    "mac": {
+      "category": "public.app-category.productivity",
+      "target": "dmg"
+    }
+  },
+  "dependencies": {
+    "chokidar": "^4.0.0",
+    "docx": "^9.6.1"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  }
+}

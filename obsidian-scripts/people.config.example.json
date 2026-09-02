@@ -1,0 +1,19 @@
+{
+  "_comment": "Copy to people.config.json (gitignored) and fill in your own team. Never commit real names or addresses.",
+
+  "people_folder": "People/My Team",
+
+  "direct_reports": [
+    "Person One @alias1",
+    "Person Two @alias2"
+  ],
+
+  "directs": [
+    "person.one@example.com",
+    "person.two@example.com"
+  ],
+
+  "leadership": [
+    "my.manager@example.com"
+  ]
+}

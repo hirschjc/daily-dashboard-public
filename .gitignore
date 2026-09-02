@@ -1,0 +1,70 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Electron build output
+dist/
+out/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Real names / addresses of colleagues — never commit these
+people.config.json
+**/people.config.json
+!**/people.config.example.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Obsidian vault (personal notes — not part of this repo)
+Obsidian/
+
+# Personal/work documents
+*.docx
+*.pdf
+*.xlsx
+*.csv
+*.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.svg
+!food-security-ecosystem-amazon.svg
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.hypothesis/
+
+# Temp files
+temp-audio/
+_tmp_*.py
+*.log
+
+# Kiro specs (internal planning docs)
+.kiro/
+
+# Personal scripts and drafts not part of the dashboard
+DRAFT_EMAIL_*.md
+EMAIL_TO_*.md
+FILES_FOR_*.md
+SEND_TO_*.md
+*_SUMMARY.md
+*_COMPLETE.md
+*_UPDATES*.md
+annual_review*.md
+doer-to-manager*.md
+immediate-crisis*.md
+alice_*.md
+Jen_*.md
